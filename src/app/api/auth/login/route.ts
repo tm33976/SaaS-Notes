@@ -32,5 +32,6 @@ export async function POST(req: Request) {
   } catch (error) {
     console.error('Login error:', error);
     return NextResponse.json({ error: 'An internal error occurred' }, { status: 500 });
+    
   }
 }
